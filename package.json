@@ -15,7 +15,7 @@
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"
   },
   "dependencies": {
-    "next": "15.5.20",
+    "next": "15.5.29",
     "next-intl": "^4.13.1",
     "react": "19.2.7",
     "react-dom": "19.2.7",
@@ -24,18 +24,18 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.5",
     "@eslint/js": "^9.39.4",
-    "@opennextjs/cloudflare": "^1.20.1",
+    "@opennextjs/cloudflare": "^1.20.19",
     "@tailwindcss/postcss": "^4.3.2",
     "@types/node": "22.20.0",
     "@types/react": "19.2.17",
     "@types/react-dom": "19.2.3",
     "eslint": "^9.39.4",
-    "eslint-config-next": "15.5.20",
+    "eslint-config-next": "15.5.29",
     "tailwindcss": "^4.3.2",
     "tsx": "^4.23.0",
     "typescript": "5.9.3",
     "vitest": "^4.1.9",
-    "wrangler": "^4.108.0"
+    "wrangler": "^4.148.0"
   },
   "packageManager": "pnpm@11.7.0"
 }
